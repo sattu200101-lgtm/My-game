@@ -1,0 +1,6 @@
+{
+  "name": "The Forgotten Jungle",
+  "description": "A 3D third-person open-world survival horror and action-adventure game set in an uncharted jungle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
